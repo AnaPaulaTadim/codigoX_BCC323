@@ -4,22 +4,6 @@ Trabalho prático de Programação Web (UFOP). A plataforma transforma a cartilh
 
 Feito com **Django 5.2**, **PostgreSQL 16** e **Tailwind CSS v3**, no padrão MVT (templates do Django, sem front-end separado).
 
-## Veja funcionando
-
-<!-- ARRASTE O ARQUIVO resumo-4x.mp4 PARA ESTA LINHA: o GitHub gera o link do vídeo sozinho. Depois apague este comentário. -->
-
-
-
-
-
-### Como o site funciona
-
-- **Aluna:** entra com e-mail e senha e vê, no painel, a Pré-Trilha, a Trilha, os simuladores, os pontos e as medalhas. Mesmo com tudo à mostra, a aluna segue uma ordem: **só chega à etapa de construir as telinhas (o editor de telas) depois de concluir a etapa anterior**. Os desafios ainda não liberados aparecem bloqueados, com cadeado, e o botão "Continuar" leva sempre ao próximo desafio da fila.
-- **Pré-Trilha:** 13 desafios-tutorial, com passo a passo, "Dica de ouro" e o botão "Concluí o desafio". Cada desafio concluído dá pontos.
-- **Trilha:** 7 desafios de construção no editor de telas. A aluna monta a tela escolhendo componentes (rótulo, botão, caixa de texto, imagem) e o site confere sozinho se ela cumpriu o desafio.
-- **Simuladores:** treino de atalhos do teclado e um quiz das peças do computador, que também rendem pontos.
-- **Mentora:** acompanha a turma num painel com o progresso de cada aluna e destaca quem está parada há mais de 7 dias. Pode dar ou tirar pontos (sempre com motivo, que fica no histórico) e gerar uma senha nova para a aluna.
-- **Candidaturas:** qualquer pessoa pode se inscrever pelo formulário público e consultar o andamento pelo protocolo. A mentora avalia e, ao aprovar, cria a conta da aluna.
 
 ## O que a plataforma faz
 
