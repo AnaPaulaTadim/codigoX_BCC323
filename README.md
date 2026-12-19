@@ -8,7 +8,7 @@ Feito com **Django 5.2**, **PostgreSQL 16** e **Tailwind CSS v3**, no padrão MV
 
 <!-- ARRASTE O ARQUIVO resumo-4x.mp4 PARA ESTA LINHA: o GitHub gera o link do vídeo sozinho. Depois apague este comentário. -->
 
-Vídeo acelerado (4x) passando pela plataforma. A versão completa, em velocidade normal, está em [docs/video/completo-leve.mp4](docs/video/completo-leve.mp4).
+Vídeo acelerado (4x) passando pela plataforma: login, painel da aluna, Pré-Trilha, editor de telas, simuladores e painel da mentora.
 
 ### Como o site funciona
 
